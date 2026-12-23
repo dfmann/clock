@@ -15,7 +15,7 @@ Controls a 24V non-addressable common-cathode RGB LED strip via 7 buttons and th
 
 ## Wiring
 
-See `circuit_diagram.svg` for the full schematic.
+![Circuit Diagram](circuit_diagram.svg)
 
 ### Buttons
 
